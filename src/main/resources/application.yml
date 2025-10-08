@@ -1,0 +1,13 @@
+spring:
+  data:
+    mongodb:
+      username: asitpanda577
+      password: Asit1972
+      host: localhost
+      port: 27017
+      database: chat_application
+      authentication-database: admin
+
+
+server:
+  port: 8080
